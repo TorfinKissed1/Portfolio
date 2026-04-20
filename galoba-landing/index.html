@@ -1,0 +1,1404 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Подача иска по ЗоЗПП через общество «Диалог» — бесплатно для юриста</title>
+<meta name="description" content="Бесплатно проверим иск по защите прав потребителей, подадим через ГАС или почтой и поможем с процессуальным сопровождением. Для юриста — без оплаты за подачу.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2b4a;
+    --navy-light: #243558;
+    --red: #c0392b;
+    --red-hover: #a93226;
+    --white: #ffffff;
+    --gray-bg: #f5f6f8;
+    --gray-border: #e0e4eb;
+    --gray-light: #eef0f4;
+    --text: #1a2b4a;
+    --text-muted: #5a6a82;
+    --text-light: #8494aa;
+    --radius: 5px;
+    --shadow-card: 0 2px 12px rgba(26,43,74,0.07);
+    --shadow-hover: 0 6px 24px rgba(26,43,74,0.13);
+    --container: 1200px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Manrope', sans-serif;
+    font-size: 15px;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.65;
+  }
+
+  /* ── HEADER ── */
+  .site-header {
+    background: var(--navy);
+    padding: 0 24px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  .header-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--white);
+    text-decoration: none;
+    letter-spacing: -0.3px;
+  }
+  .logo span { color: #e74c3c; }
+  .header-nav { display: flex; gap: 28px; align-items: center; }
+  .header-nav a {
+    color: rgba(255,255,255,0.72);
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 500;
+    transition: color .2s;
+  }
+  .header-nav a:hover { color: var(--white); }
+  .header-phone {
+    color: var(--white) !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+  }
+
+  /* ── CONTAINER ── */
+  .container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ── SECTION SPACING ── */
+  section { padding: 80px 0; }
+  section:nth-child(odd) { background: var(--white); }
+  section:nth-child(even) { background: var(--gray-bg); }
+
+  /* ── SECTION HEADER ── */
+  .section-eyebrow {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 10px;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.28;
+    margin-bottom: 12px;
+  }
+  .section-sub {
+    font-size: 15.5px;
+    color: var(--text-muted);
+    max-width: 580px;
+  }
+  .section-header { margin-bottom: 48px; }
+
+  /* ── BUTTONS ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 28px;
+    height: 50px;
+    border-radius: var(--radius);
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    transition: background .18s, transform .15s, box-shadow .18s;
+    white-space: nowrap;
+  }
+  .btn-primary {
+    background: var(--red);
+    color: var(--white);
+  }
+  .btn-primary:hover {
+    background: var(--red-hover);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(192,57,43,0.35);
+  }
+  .btn-secondary {
+    background: transparent;
+    color: var(--navy);
+    border: 2px solid var(--navy);
+  }
+  .btn-secondary:hover {
+    background: var(--navy);
+    color: var(--white);
+    transform: translateY(-1px);
+  }
+  .btn-outline-white {
+    background: transparent;
+    color: var(--white);
+    border: 2px solid rgba(255,255,255,0.5);
+  }
+  .btn-outline-white:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.8);
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--navy);
+    padding: 0;
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 70% 80% at 80% 50%, rgba(192,57,43,0.08) 0%, transparent 70%),
+                radial-gradient(ellipse 50% 60% at 10% 80%, rgba(255,255,255,0.03) 0%, transparent 60%);
+  }
+  .hero-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 72px 24px;
+    display: grid;
+    grid-template-columns: 1fr 440px;
+    gap: 64px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.55);
+    border: 1px solid rgba(255,255,255,0.18);
+    border-radius: var(--radius);
+    padding: 4px 10px;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.22;
+    margin-bottom: 16px;
+    letter-spacing: -0.5px;
+  }
+  .hero h1 span { color: #e74c3c; }
+  .hero-sub {
+    font-size: 16px;
+    color: rgba(255,255,255,0.72);
+    line-height: 1.7;
+    margin-bottom: 28px;
+    max-width: 520px;
+  }
+  .hero-bullets {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 32px;
+  }
+  .hero-bullets li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14.5px;
+    color: rgba(255,255,255,0.82);
+    font-weight: 500;
+  }
+  .hero-bullets li::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--red);
+    flex-shrink: 0;
+  }
+  .hero-cta {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 36px;
+  }
+  .hero-trust {
+    display: flex;
+    gap: 24px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+  }
+  .trust-item {
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+  }
+  .trust-item strong { color: rgba(255,255,255,0.85); font-weight: 600; }
+  .trust-dot { color: rgba(255,255,255,0.2); }
+
+  /* Hero illustration */
+  .hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .hero-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 8px;
+    padding: 28px;
+    width: 100%;
+    max-width: 380px;
+    backdrop-filter: blur(4px);
+  }
+  .hero-card-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 16px;
+  }
+  .hero-card-items { display: flex; flex-direction: column; gap: 12px; }
+  .hci {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 16px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: var(--radius);
+  }
+  .hci-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: var(--radius);
+    background: rgba(192,57,43,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 18px;
+  }
+  .hci-text { flex: 1; }
+  .hci-title { font-size: 13px; font-weight: 700; color: var(--white); }
+  .hci-sub { font-size: 11.5px; color: rgba(255,255,255,0.45); margin-top: 2px; }
+  .hci-badge {
+    background: rgba(192,57,43,0.2);
+    color: #e74c3c;
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
+
+  /* ── BENEFITS CARDS ── */
+  .cards-grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+  .card {
+    background: var(--white);
+    border: 1px solid var(--gray-border);
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    transition: box-shadow .2s, transform .2s;
+    position: relative;
+  }
+  .card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-3px);
+  }
+  .card-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+  }
+  .card-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 4px 9px;
+    border-radius: 3px;
+    letter-spacing: 0.3px;
+  }
+  .card-badge.red { background: var(--red); }
+  .card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 10px;
+    line-height: 1.3;
+  }
+  .card p { font-size: 13.5px; color: var(--text-muted); line-height: 1.65; }
+
+  .cta-row {
+    text-align: center;
+    margin-top: 36px;
+  }
+
+  /* ── NOTE BOX ── */
+  .note-box {
+    background: var(--gray-light);
+    border-left: 3px solid var(--navy);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 14px 20px;
+    margin-top: 28px;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
+  /* ── ARGUMENT CARDS ── */
+  .cards-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .arg-card {
+    background: var(--white);
+    border: 1px solid var(--gray-border);
+    border-radius: var(--radius);
+    padding: 32px 24px;
+    transition: box-shadow .2s, transform .2s;
+  }
+  .arg-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-3px);
+  }
+  .arg-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 44px;
+    font-weight: 700;
+    color: var(--gray-border);
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+  .arg-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 10px;
+    line-height: 1.35;
+  }
+  .arg-card p { font-size: 13.5px; color: var(--text-muted); }
+
+  /* ── TIMELINE ── */
+  .timeline {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    position: relative;
+  }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    top: 32px;
+    left: calc(12.5% + 16px);
+    right: calc(12.5% + 16px);
+    height: 2px;
+    background: var(--gray-border);
+    z-index: 0;
+  }
+  .timeline-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 16px;
+    position: relative;
+    z-index: 1;
+  }
+  .step-num {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    transition: background .2s, transform .2s;
+    flex-shrink: 0;
+  }
+  .timeline-step:hover .step-num {
+    background: var(--red);
+    transform: scale(1.1);
+  }
+  .step-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+    line-height: 1.3;
+  }
+  .step-text { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+  .timeline-note {
+    background: var(--navy);
+    color: var(--white);
+    border-radius: var(--radius);
+    padding: 16px 24px;
+    margin-top: 36px;
+    font-size: 13.5px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .timeline-note::before {
+    content: 'ℹ';
+    font-size: 18px;
+    opacity: 0.6;
+    flex-shrink: 0;
+  }
+
+  /* ── ROLES SCHEMA ── */
+  .roles-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 40px;
+  }
+  .role-card {
+    border: 2px solid var(--gray-border);
+    border-radius: var(--radius);
+    padding: 28px 24px;
+    text-align: center;
+    transition: border-color .2s, transform .2s, box-shadow .2s;
+    background: var(--white);
+  }
+  .role-card:hover {
+    border-color: var(--navy);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+  }
+  .role-card.accent { border-color: var(--red); }
+  .role-icon { font-size: 36px; margin-bottom: 12px; }
+  .role-label {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 6px;
+  }
+  .role-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .role-card p { font-size: 13px; color: var(--text-muted); }
+  .roles-arrows {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 28px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .roles-arrows span { color: var(--navy); font-weight: 600; }
+
+  /* Iск preview */
+  .isk-preview {
+    background: var(--gray-bg);
+    border: 1px solid var(--gray-border);
+    border-left: 4px solid var(--navy);
+    border-radius: var(--radius);
+    padding: 24px 28px;
+    font-family: 'Courier New', monospace;
+    font-size: 13px;
+    color: var(--text);
+    line-height: 1.8;
+    margin-bottom: 20px;
+  }
+  .isk-preview .isk-line { display: block; }
+  .isk-preview .isk-key { color: var(--text-muted); }
+  .isk-preview .isk-val { color: var(--navy); font-weight: 600; }
+
+  /* ── PRACTICE CARDS ── */
+  .practice-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .practice-card {
+    background: var(--white);
+    border: 1px solid var(--gray-border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: box-shadow .2s, transform .2s;
+  }
+  .practice-card:hover {
+    box-shadow: var(--shadow-hover);
+    transform: translateY(-3px);
+  }
+  .practice-img {
+    height: 160px;
+    background: var(--navy-light);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 48px;
+  }
+  .practice-img::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(26,43,74,0.5) 100%);
+  }
+  .practice-body { padding: 20px 20px 24px; }
+  .practice-meta {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 10px;
+    font-size: 11.5px;
+    color: var(--text-light);
+    font-weight: 500;
+  }
+  .practice-tag {
+    color: var(--red);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .practice-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--navy);
+    line-height: 1.35;
+    margin-bottom: 8px;
+  }
+  .practice-card p { font-size: 13px; color: var(--text-muted); line-height: 1.6; margin-bottom: 16px; }
+  .practice-link {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--red);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    transition: gap .18s;
+  }
+  .practice-link:hover { gap: 9px; }
+
+  /* ── FAQ ── */
+  .faq-list { max-width: 780px; margin: 0 auto; }
+  .faq-item {
+    border-bottom: 1px solid var(--gray-border);
+  }
+  .faq-item:first-child { border-top: 1px solid var(--gray-border); }
+  .faq-q {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 20px 0;
+    text-align: left;
+    font-family: 'Manrope', sans-serif;
+    font-size: 15.5px;
+    font-weight: 700;
+    color: var(--navy);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    transition: color .18s;
+  }
+  .faq-q:hover { color: var(--red); }
+  .faq-arrow {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 2px solid var(--gray-border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: all .22s;
+    font-size: 16px;
+    color: var(--text-muted);
+  }
+  .faq-item.open .faq-arrow {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: var(--white);
+    transform: rotate(180deg);
+  }
+  .faq-a {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    line-height: 1.7;
+    padding-bottom: 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .3s ease, padding-bottom .3s ease;
+  }
+  .faq-item.open .faq-a {
+    max-height: 400px;
+    padding-bottom: 20px;
+  }
+
+  /* ── FINAL CTA ── */
+  .final-cta { background: var(--navy) !important; padding: 80px 0; }
+  .final-cta-inner {
+    display: grid;
+    grid-template-columns: 1fr 480px;
+    gap: 64px;
+    align-items: start;
+  }
+  .final-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.3;
+    margin-bottom: 24px;
+  }
+  .trust-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .trust-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14.5px;
+    color: rgba(255,255,255,0.8);
+  }
+  .trust-list li::before {
+    content: '✓';
+    width: 22px;
+    height: 22px;
+    background: rgba(192,57,43,0.3);
+    color: #e74c3c;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 700;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .contact-row {
+    font-size: 13.5px;
+    color: rgba(255,255,255,0.5);
+  }
+  .contact-row a { color: rgba(255,255,255,0.7); }
+
+  /* Form */
+  .form-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 32px;
+  }
+  .form-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 24px;
+    line-height: 1.35;
+  }
+  .form-row { margin-bottom: 14px; }
+  .form-row label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 6px;
+  }
+  .form-row label .req { color: var(--red); }
+  .form-row input,
+  .form-row textarea,
+  .form-row select {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1.5px solid var(--gray-border);
+    border-radius: var(--radius);
+    font-family: 'Manrope', sans-serif;
+    font-size: 14px;
+    color: var(--text);
+    background: var(--white);
+    transition: border-color .18s;
+    outline: none;
+  }
+  .form-row input:focus,
+  .form-row textarea:focus {
+    border-color: var(--navy);
+  }
+  .form-row textarea { min-height: 80px; resize: vertical; }
+  .form-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-top: 8px;
+    margin-bottom: 16px;
+  }
+  .form-check input { width: auto; margin-top: 2px; flex-shrink: 0; }
+  .form-card .btn { width: 100%; justify-content: center; height: 52px; font-size: 14.5px; }
+  .form-note { font-size: 12px; color: var(--text-light); margin-top: 12px; text-align: center; }
+
+  /* ── POPUP ── */
+  .popup-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(10,18,32,0.7);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity .25s;
+  }
+  .popup-overlay.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+  .popup {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 40px;
+    max-width: 520px;
+    width: 100%;
+    position: relative;
+    transform: translateY(20px) scale(0.97);
+    transition: transform .25s;
+    box-shadow: 0 20px 60px rgba(10,18,32,0.3);
+  }
+  .popup-overlay.open .popup {
+    transform: translateY(0) scale(1);
+  }
+  .popup-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: var(--gray-bg);
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    transition: background .18s;
+  }
+  .popup-close:hover { background: var(--gray-border); }
+  .popup h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+    padding-right: 32px;
+  }
+  .popup-sub {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+    line-height: 1.65;
+  }
+  .popup-success {
+    text-align: center;
+    padding: 20px 0;
+    display: none;
+  }
+  .popup-success.show { display: block; }
+  .popup-form.hide { display: none; }
+  .success-icon { font-size: 48px; margin-bottom: 16px; }
+  .success-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .success-sub { font-size: 14px; color: var(--text-muted); }
+  .popup-link {
+    display: block;
+    text-align: center;
+    margin-top: 12px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .popup-link a { color: var(--navy); font-weight: 600; }
+
+  /* ── FOOTER ── */
+  .site-footer {
+    background: #111d2e;
+    padding: 40px 24px;
+    color: rgba(255,255,255,0.45);
+    font-size: 13px;
+  }
+  .footer-inner {
+    max-width: var(--container);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: rgba(255,255,255,0.7);
+  }
+  .footer-logo span { color: #e74c3c; }
+  .footer-links { display: flex; gap: 20px; }
+  .footer-links a { color: rgba(255,255,255,0.4); text-decoration: none; transition: color .18s; }
+  .footer-links a:hover { color: rgba(255,255,255,0.7); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1024px) {
+    .cards-grid-4 { grid-template-columns: repeat(2, 1fr); }
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .hero-visual { display: none; }
+    .timeline { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+    .timeline::before { display: none; }
+    .final-cta-inner { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 768px) {
+    section { padding: 48px 0; }
+    .section-title { font-size: 26px; }
+    .hero h1 { font-size: 30px; }
+    .cards-grid-4,
+    .cards-grid-3,
+    .roles-grid,
+    .practice-grid { grid-template-columns: 1fr; }
+    .timeline { grid-template-columns: 1fr; }
+    .hero-trust { flex-direction: column; gap: 10px; }
+    .hero-cta { flex-direction: column; }
+    .header-nav { display: none; }
+    .final-cta-inner { grid-template-columns: 1fr; }
+    .popup { padding: 28px 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── HEADER ── -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="/" class="logo">galoba<span>.</span>ru</a>
+    <nav class="header-nav">
+      <a href="#">О нас</a>
+      <a href="#">Услуги</a>
+      <a href="#">Судебная практика</a>
+      <a href="#">Новости</a>
+      <a href="#" class="header-phone">+7 (800) 000-00-00</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Партнёрство для юристов по потребительским спорам</div>
+      <h1>Подача иска по ЗоЗПП через общество «Диалог» — <span>бесплатно</span> для юриста</h1>
+      <p class="hero-sub">Вы ведёте дело и сохраняете клиента. Мы бесплатно проверяем иск, подаём пакет в суд и берём на себя техническое сопровождение процесса.</p>
+      <ul class="hero-bullets">
+        <li>Бесплатная проверка иска и приложений</li>
+        <li>Подача через ГАС «Правосудие» или почтой России</li>
+        <li>Процессуальные преимущества для доверителя</li>
+      </ul>
+      <div class="hero-cta">
+        <button class="btn btn-primary" onclick="openPopup()">Отправить иск на бесплатную проверку</button>
+        <a href="#how" class="btn btn-outline-white">Как это работает</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item"><strong>С 2004 года</strong></div>
+        <div class="trust-dot">·</div>
+        <div class="trust-item"><strong>Роспотребнадзор</strong> и госорганы</div>
+        <div class="trust-dot">·</div>
+        <div class="trust-item">Реальная <strong>судебная практика</strong></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-card">
+        <div class="hero-card-label">Что мы берём на себя</div>
+        <div class="hero-card-items">
+          <div class="hci">
+            <div class="hci-icon">📋</div>
+            <div class="hci-text">
+              <div class="hci-title">Проверка иска</div>
+              <div class="hci-sub">Структура, расчёты, доказательства</div>
+            </div>
+            <div class="hci-badge">До 3 ч.</div>
+          </div>
+          <div class="hci">
+            <div class="hci-icon">⚖️</div>
+            <div class="hci-text">
+              <div class="hci-title">Подача в суд</div>
+              <div class="hci-sub">ГАС «Правосудие» или почтой</div>
+            </div>
+            <div class="hci-badge">В тот же день</div>
+          </div>
+          <div class="hci">
+            <div class="hci-icon">🔍</div>
+            <div class="hci-text">
+              <div class="hci-title">Сопровождение</div>
+              <div class="hci-sub">Движение дела, ходатайства</div>
+            </div>
+            <div class="hci-badge">Дистанционно</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── BENEFITS ── -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Что вы получаете</div>
+      <h2 class="section-title">Снимаем рутину, ускоряем подачу,<br>не забираем клиента</h2>
+      <p class="section-sub">Четыре конкретных результата для вашей практики</p>
+    </div>
+    <div class="cards-grid-4">
+      <div class="card">
+        <div class="card-badge">До 3 часов</div>
+        <span class="card-icon">📋</span>
+        <h3>Бесплатно проверим иск</h3>
+        <p>Проверяем подсудность, доказательства, расчёт цены иска и логику требований. На выходе — выверенный пакет, готовый к подаче.</p>
+      </div>
+      <div class="card">
+        <div class="card-badge">В тот же день</div>
+        <span class="card-icon">📤</span>
+        <h3>Подадим пакет в суд</h3>
+        <p>Направляем иск через ГАС «Правосудие» или заказным письмом. Вам не нужно тратить время на техническую отправку.</p>
+      </div>
+      <div class="card">
+        <div class="card-badge">Дистанционно</div>
+        <span class="card-icon">🔍</span>
+        <h3>Поможем после подачи</h3>
+        <p>Отслеживаем движение дела, по согласованию направляем ходатайства и отзывы. Вы остаётесь основным представителем.</p>
+      </div>
+      <div class="card">
+        <div class="card-badge red">До 50%</div>
+        <span class="card-icon">💼</span>
+        <h3>Дадим доп. мотивацию</h3>
+        <p>При выигрыше общество получает штраф по ст.&nbsp;13 ЗоЗПП и может перечислить вам до 50% этой суммы как премию за сотрудничество.</p>
+      </div>
+    </div>
+    <div class="note-box">
+      Отношения с доверителем и ваш основной гонорар остаются за вами.
+    </div>
+    <div class="cta-row">
+      <button class="btn btn-primary" onclick="openPopup()">Отправить иск на бесплатную проверку</button>
+    </div>
+  </div>
+</section>
+
+<!-- ── ARGUMENTS ── -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Аргументы для доверителя</div>
+      <h2 class="section-title">Почему эту модель проще<br>продать вашему клиенту</h2>
+      <p class="section-sub">Не абстрактные плюсы, а конкретные аргументы, которые снижают страх перед судом</p>
+    </div>
+    <div class="cards-grid-3">
+      <div class="arg-card">
+        <div class="arg-num">01</div>
+        <h3>Госпошлина: меньше барьеров</h3>
+        <p>Когда иск подаёт общество в интересах потребителя, действует отдельная льгота по госпошлине. Для клиента это снижает порог входа в спор.</p>
+      </div>
+      <div class="arg-card">
+        <div class="arg-num">02</div>
+        <h3>Экспертиза: не всегда нужна предоплата</h3>
+        <p>Участие общества помогает выстроить процессуальную позицию так, чтобы расходы на экспертизу не превращались в мгновенную финансовую нагрузку.</p>
+      </div>
+      <div class="arg-card">
+        <div class="arg-num">03</div>
+        <h3>Финансовый барьер снижается</h3>
+        <p>Такая процессуальная конструкция делает спор психологически и финансово легче для старта. Это сильный аргумент для клиента, который сомневается.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── TIMELINE ── -->
+<section id="how">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Как строится сотрудничество</div>
+      <h2 class="section-title">Нужен только пакет документов.<br>Остальное мы берём на себя.</h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-step">
+        <div class="step-num">1</div>
+        <div class="step-title">Вы отправляете документы</div>
+        <p class="step-text">Иск в .doc/.docx, приложения в .pdf, скан доверенности от потребителя.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-num">2</div>
+        <div class="step-title">Мы проверяем пакет</div>
+        <p class="step-text">Смотрим структуру иска, доказательства, расчёты, приложения и общую логику позиции.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-num">3</div>
+        <div class="step-title">Мы подаём иск</div>
+        <p class="step-text">Направляем пакет через ГАС «Правосудие» или почтой — по правилам нужного суда.</p>
+      </div>
+      <div class="timeline-step">
+        <div class="step-num">4</div>
+        <div class="step-title">Мы сопровождаем процесс</div>
+        <p class="step-text">Мониторим движение дела, помогаем с процессуальными документами и сообщаем о заседаниях.</p>
+      </div>
+    </div>
+    <div class="timeline-note">
+      При выигрыше общество получает штраф по ст.&nbsp;13 ЗоЗПП; юристу может быть выплачена премия по внутреннему порядку сотрудничества.
+    </div>
+    <div class="cta-row" style="margin-top:28px">
+      <button class="btn btn-primary" onclick="openPopup()">Отправить документы</button>
+    </div>
+  </div>
+</section>
+
+<!-- ── ROLES ── -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Процессуальная конструкция</div>
+      <h2 class="section-title">Как правильно указать<br>общество в иске</h2>
+      <p class="section-sub">Три роли — одна чёткая логика</p>
+    </div>
+    <div class="roles-grid">
+      <div class="role-card accent">
+        <div class="role-icon">🏛️</div>
+        <div class="role-label">Процессуальный истец</div>
+        <h3>Общество «Диалог»</h3>
+        <p>Подаёт иск, ведёт техническое сопровождение, берёт на себя процессуальную рутину</p>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">👤</div>
+        <div class="role-label">Материальный истец</div>
+        <h3>Потребитель</h3>
+        <p>В чьих интересах подаётся иск. Доверенность на вас остаётся в силе</p>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">⚖️</div>
+        <div class="role-label">Представитель</div>
+        <h3>Юрист</h3>
+        <p>Вы остаётесь основным представителем по доверенности. Позиция и клиент — за вами</p>
+      </div>
+    </div>
+    <div class="isk-preview">
+      <span class="isk-line"><span class="isk-key">В </span><span class="isk-val">[Название суда]</span></span>
+      <span class="isk-line"><span class="isk-key">Истец (процессуальный): </span><span class="isk-val">СПб ООП «Диалог»</span></span>
+      <span class="isk-line"><span class="isk-key">Материальный истец: </span><span class="isk-val">Иванов Иван Иванович</span></span>
+      <span class="isk-line"><span class="isk-key">Представитель истца: </span><span class="isk-val">Петров Пётр Петрович</span></span>
+      <span class="isk-line"><span class="isk-key">Ответчик: </span><span class="isk-val">ООО «Продавец»</span></span>
+    </div>
+    <a href="#" class="btn btn-secondary">⬇ Скачать пример шапки иска</a>
+  </div>
+</section>
+
+<!-- ── PRACTICE ── -->
+<section>
+  <div class="container">
+    <div class="section-header">
+      <div class="section-eyebrow">Судебная практика</div>
+      <h2 class="section-title">Реальные дела,<br>реальные результаты</h2>
+    </div>
+    <div class="practice-grid">
+      <div class="practice-card">
+        <div class="practice-img">📄</div>
+        <div class="practice-body">
+          <div class="practice-meta">
+            <span class="practice-tag">Судебная практика</span>
+            <span>12 марта 2025</span>
+          </div>
+          <h3>Взыскание по договору купли-продажи некачественного товара</h3>
+          <p>Иск подан через общество. Суд полностью удовлетворил требования потребителя, включая штраф по ст. 13 ЗоЗПП.</p>
+          <a href="#" class="practice-link">Читать подробнее →</a>
+        </div>
+      </div>
+      <div class="practice-card">
+        <div class="practice-img">⚖️</div>
+        <div class="practice-body">
+          <div class="practice-meta">
+            <span class="practice-tag">Судебная практика</span>
+            <span>4 февраля 2025</span>
+          </div>
+          <h3>Спор с застройщиком: защита дольщика через процессуального истца</h3>
+          <p>Особенности участия общества в делах по ДДУ. Процессуальная конструкция, позволившая снизить финансовый барьер.</p>
+          <a href="#" class="practice-link">Читать подробнее →</a>
+        </div>
+      </div>
+      <div class="practice-card">
+        <div class="practice-img">🏛️</div>
+        <div class="practice-body">
+          <div class="practice-meta">
+            <span class="practice-tag">Судебная практика</span>
+            <span>18 января 2025</span>
+          </div>
+          <h3>Возврат денег за услугу ненадлежащего качества: 3 месяца от подачи до решения</h3>
+          <p>Совместная работа с юристом-партнёром: от проверки иска до получения исполнительного листа.</p>
+          <a href="#" class="practice-link">Читать подробнее →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section>
+  <div class="container">
+    <div class="section-header" style="text-align:center">
+      <div class="section-eyebrow">Вопросы и ответы</div>
+      <h2 class="section-title">Часто спрашивают</h2>
+      <p class="section-sub" style="margin:0 auto">Главные возражения — коротко и по делу</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          А вы не заберёте моего клиента?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          Нет. Договор и доверенность остаются между вами и доверителем. Мы встраиваемся в процесс как партнёр по подаче и сопровождению, а не как замена вашего представительства.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Можно ли использовать модель без согласия доверителя?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          Нет. Участие общества должно быть отражено в иске и согласовано с доверителем. Это нужно объяснять как преимущество, а не как скрытую схему.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Что нужно для бесплатной проверки?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          Проект иска, приложения в PDF, данные по подсудности и доверенность. Чем полнее пакет, тем быстрее можно дать точную рекомендацию перед подачей.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Как выплачивается премия от штрафа?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          При выигрыше общество получает штраф по ст.&nbsp;13 ЗоЗПП и может перечислить вам до 50% полученной суммы как премию. Это дополнительная выплата, а не замена вашего гонорара.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Вы работаете только с профильными ЗоЗПП-юристами?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          Нет. Модель подходит и профильным юристам, и тем, кто ведёт потребительский спор эпизодически. Наша задача — усилить вашу подачу, а не заменить вашу экспертизу.
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Сколько стоит сотрудничество?
+          <span class="faq-arrow">▾</span>
+        </button>
+        <div class="faq-a">
+          Проверка и подача иска — бесплатно для юриста. Экономика партнёрства строится на штрафе по выигранным делам и внутренних соглашениях.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FINAL CTA ── -->
+<section class="final-cta">
+  <div class="container">
+    <div class="final-cta-inner">
+      <div>
+        <h2>Пришлите пакет документов — мы посмотрим, как подать его через общество «Диалог» без лишней рутины</h2>
+        <ul class="trust-list">
+          <li>Бесплатная проверка иска</li>
+          <li>Подача через ГАС или почтой</li>
+          <li>Техническое сопровождение процесса</li>
+          <li>Конфиденциально и без замены вашего гонорара</li>
+        </ul>
+        <div class="contact-row">
+          Или отправьте напрямую: <a href="mailto:info@galoba.ru">info@galoba.ru</a> с темой «Подача иска»
+        </div>
+      </div>
+      <div>
+        <div class="form-card">
+          <h3>Бесплатная проверка иска по ЗоЗПП</h3>
+          <form onsubmit="handleFormSubmit(event)">
+            <div class="form-row">
+              <label>Имя <span class="req">*</span></label>
+              <input type="text" placeholder="Как к вам обращаться" required>
+            </div>
+            <div class="form-row">
+              <label>Телефон <span class="req">*</span></label>
+              <input type="tel" placeholder="+7 (___) ___-__-__" required>
+            </div>
+            <div class="form-row">
+              <label>E-mail</label>
+              <input type="email" placeholder="для удобной переписки">
+            </div>
+            <div class="form-row">
+              <label>Кратко о споре</label>
+              <textarea placeholder="Суть требований, ответчик, сумма иска..."></textarea>
+            </div>
+            <div class="form-check">
+              <input type="checkbox" required>
+              <span>Согласен с <a href="#" style="color:var(--navy)">политикой конфиденциальности</a></span>
+            </div>
+            <button type="submit" class="btn btn-primary">Отправить на проверку</button>
+          </form>
+          <div class="form-note">Ответим в тот же рабочий день</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-logo">galoba<span>.</span>ru</div>
+    <div>СПб ООП «Диалог» — с 2004 года</div>
+    <div class="footer-links">
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">О нас</a>
+      <a href="#">Контакты</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ── POPUP ── -->
+<div class="popup-overlay" id="popupOverlay" onclick="closePopupOnOverlay(event)">
+  <div class="popup">
+    <button class="popup-close" onclick="closePopup()">✕</button>
+    <div class="popup-form" id="popupForm">
+      <h3>Бесплатная проверка иска по ЗоЗПП</h3>
+      <p class="popup-sub">Пришлите проект иска и приложения. Мы посмотрим пакет и подскажем, как подать его через общество «Диалог».</p>
+      <div class="form-row">
+        <label>Имя <span class="req">*</span></label>
+        <input type="text" placeholder="Как к вам обращаться">
+      </div>
+      <div class="form-row">
+        <label>Телефон или E-mail <span class="req">*</span></label>
+        <input type="text" placeholder="+7 или email">
+      </div>
+      <div class="form-row">
+        <label>Комментарий</label>
+        <textarea placeholder="Кратко о споре..."></textarea>
+      </div>
+      <div class="form-check">
+        <input type="checkbox">
+        <span>Согласен с <a href="#">политикой конфиденциальности</a></span>
+      </div>
+      <button class="btn btn-primary" onclick="submitPopup()">Отправить на проверку</button>
+      <div class="popup-link">Или отправьте на <a href="mailto:info@galoba.ru">info@galoba.ru</a></div>
+    </div>
+    <div class="popup-success" id="popupSuccess">
+      <div class="success-icon">✅</div>
+      <div class="success-title">Документы отправлены</div>
+      <p class="success-sub">Мы свяжемся с вами в тот же день и расскажем, как лучше подать иск через общество «Диалог».</p>
+    </div>
+  </div>
+</div>
+
+<script>
+  // ── FAQ ──
+  function toggleFaq(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // ── POPUP ──
+  function openPopup() {
+    document.getElementById('popupOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closePopup() {
+    document.getElementById('popupOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  function closePopupOnOverlay(e) {
+    if (e.target === document.getElementById('popupOverlay')) closePopup();
+  }
+  function submitPopup() {
+    document.getElementById('popupForm').classList.add('hide');
+    document.getElementById('popupSuccess').classList.add('show');
+    setTimeout(closePopup, 3500);
+  }
+  function handleFormSubmit(e) {
+    e.preventDefault();
+    const btn = e.target.querySelector('button[type=submit]');
+    btn.textContent = '✓ Отправлено!';
+    btn.style.background = '#27ae60';
+    btn.disabled = true;
+  }
+
+  // ── Keyboard close ──
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closePopup(); });
+</script>
+</body>
+</html>
